@@ -1,5 +1,5 @@
 All widgets are inside the `partials/widget` directory. Each widget may be called anywhere on the page provided it is called with the required parameters
-and following any special instructions given. (etc. comment widget must be container within `{{#post}}{{/post}}` block and disqus variable must be configured.)
+and following any special instructions given. (etc. comment widget must be contained within `{{#post}}{{/post}}` block and disqus variable must be configured.)
 
 ### Available Widgets:
 ##### Name: newsletter
